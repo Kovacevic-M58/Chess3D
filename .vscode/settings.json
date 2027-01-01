@@ -1,0 +1,5 @@
+{
+    // Odavde C++ dodatak saznaje gde su GLFW, GLEW i GLM (za Cmd + klik i dopunjavanje koda)
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+    "cmake.configureOnOpen": true
+}

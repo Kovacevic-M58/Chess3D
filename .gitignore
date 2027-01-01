@@ -1,0 +1,12 @@
+# Visual Studio
+.vs/
+/x64/
+/Chess3D/x64/
+*.vcxproj.user
+
+# CMake (macOS/Linux)
+# (kosa crta na pocetku: samo ovaj folder, a ne i packages/*/build)
+/build/
+.DS_Store
+
+# packages/ (GLEW, GLFW, GLM) namerno NIJE ignorisan, da bi projekat radio odmah posle kloniranja
